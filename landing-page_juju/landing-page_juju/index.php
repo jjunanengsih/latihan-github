@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jelajah Kuningan - Travel Agency</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header class="main-header">
+            <div class="container">
+                <h1 class="logo">Jelajah Kuningan</h1>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#tentang">Tentang Kami</a></li>
+                        <li><a href="destinasi">Destinasi</a></li>
+                        <li><a href="Kontak">Kontak</a></li>
+                    </ul>
+                    </nav>
+            </div>
+        </header>
+        <section id="beranda" class="hero-section">
+            <div class="hero-content">
+                <h2>Waktunya Berpetualang</h2>
+                <p>Rencanakan perjalanan impian Anda bersama kami. Destinasi eksotis menanti Anda.</p>
+                <a href="#destinasi" class="cta-button">Lihat Destinasi Wisata</a>
+            </div>
+        </section>
+
+        <section id="tentang" class="section about-section">
+            <div class="container">
+                <h2>Tentang Kami</h2>
+                <p>**Jelajah Kuningan** adalah agen perjalanan terpercaya yang telah melayani ribuan wisatawan sejak tahun 2010.
+                    Kami berkomitmen untuk memberikan pengalaman liburan yang tak terlupakan, aman, dan nyaman.</p>
+                    <p>Moto kami: **"Perjalanan Terbaik, Harga Terbaik."**</p>
+            </div>
+        </section>
+
+        <section id="destinasi" class="section services-section">
+            <div class="container">
+                <h2>Destinasi Unggulan</h2>
+                <div class="service-cards">
+                    <div class="card">
+                        <img src="foto/darma.jpg" alt="Wisata Danau" class="card-image">
+                        <h3>Waduk Darma</h3>
+                        <p>Eksplorasi keindahan wisata air di Waduk Darma Kuningan.</p>
+                    </div>
+                    <div class="card">
+                        <img src="foto/glamping.jpg" alt="Wisata Glamping" class="card-image">
+                        <h3>Wisata Glamping</h3>
+                        <P>Kunjungi destinasi berbagai lokasi wisata glamping di kaki Gunung Ciremai yang sejuk.</P>
+                    </div>
+                    <div class="card">
+                        <img src="foto/darma.jpg" alt="Wisata Kuliner" class="card-image">
+                        <h3>Wisata Kuliner</h3>
+                        <p>Nikmati Kuliner khas kuningan, jangan lewatkan selama anda liburan di Kuningan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="section cta-contact-section">
+            <div class="container">
+                <h2>Hubungi Kami</h2>
+                <p>Dapatkan penawaran ekslusif hari ini!</p>
+                <from action="#" method="POST" class="contant-from">
+                    <input type="text" name="nama" placeholder="Nama Anda" required>
+                    <input type="email" name="email" placeholder="Email Anda" required>
+                    <textarea name="pesan" rows="4" placeholder="Tanyakan paket wisata yang Anda minati..." required></textarea>
+                    <button type="submit" class="cta-button">Kirim Pesan</button>
+                </from>
+            </div>
+        </section>
+        
+        <footer class="main-footer">
+            <div class="container">
+                <p>&copy; 2025 Jelajah Kuningan Travel Agency. Hak Cipta Dilindungi.</p>
+            </div>
+        </footer>
+        
+    </body>
+</html>
